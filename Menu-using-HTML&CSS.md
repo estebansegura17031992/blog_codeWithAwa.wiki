@@ -43,7 +43,7 @@ We're going to explain the basic structure of the menu build by Awa in [Code wit
 </div>
 ```
 
-## Result
+## HTML Result
 ![HTML](https://live.staticflickr.com/65535/52090252570_e0a0cc34a7.jpg)
 
 CSS
@@ -96,12 +96,22 @@ CSS
     text-decoration: none;
 }
 .navbar ul li a:hover {
-	color: #B9E6F2;
+    color: #B9E6F2;
     background-color: #334F5C;
 }
 ```
 
-4.
+   * The [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display) property allowed determine the behavior of this element according to the other siblings elements
+
+   * The [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) property determinate the color of the letters in the element.
+
+   * The [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) property sets the horizontal alignment of the content inside a block element.
+
+   * The [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding) set the padding area on all four sides of the element.
+
+   * The [text-decoration](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration) property sets the appearance of decorative lines on text.
+
+4. The logo component (logo_div) is the last part added in the HTML to build, the property sets in the CSS was explained before in this Wiki, and the properties related to letter are going to be explained.
 ``` CSS
 .navbar .logo_div {
 	float: left; 
@@ -116,6 +126,15 @@ CSS
 	font-family: 'Tangerine', cursive;
 }
 ```
+
+   * The [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size) property sets the size of the font
+
+   * The [letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing) property sets the horizontal spacing behavior between text characters.
+
+   * The [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) property sets the weight (or boldness) of the font.
+
+## CSS Result
+![CSS](https://live.staticflickr.com/65535/52091399349_3ac8fce633.jpg)
 
 A full example of the menu explained in this wiki can be found [here](https://codepen.io/estebansegura17031992/pen/bGLrVXm) 
    
