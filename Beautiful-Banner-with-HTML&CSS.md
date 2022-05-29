@@ -63,7 +63,7 @@
 ![HTML](https://live.staticflickr.com/65535/52097760125_c2d1e5b31a.jpg)
 
 ## CSS
-The first element that was be stilyng going to be the _container_box_ with class name _banner_, first adding a 5 pixeles on top and bottom related to his parent (in this case the parent is the window) and a *[auto](https://developer.mozilla.org/en-US/docs/learn/css/building_blocks#auto_margins)* (they take up the available horizontal space in the element’s container equally ) property on left and right sides related to his parents. Also set the minimum height([min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)) of the content in 400 pixeles, prevents that the height of the content becoming smaller thant the value specified. The letters inside the elements going to set white, and the border-radius of the container going to set in 5 pixeles, also set and image and give a size inside the containers using the properties [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) and [background-size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size). 
+The first element that was still going to be the _container_box_ with class name _banner_, first adding 5 pixels on top and bottom related to his parent (in this case the parent is the window) and a *[auto](https://developer.mozilla.org/en-US/docs/learn/css/building_blocks#auto_margins)* (they take up the available horizontal space in the element’s container equally ) property on the left and right sides related to his parents. Also set the minimum height([min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)) of the content in 400 pixels, preventing the height of the content from becoming smaller than the value specified. The letters inside the elements going to be set in white, and the border radius of the container going to be set in 5 pixels, also set an image and give a size inside the containers using the properties [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) and [background-size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size). 
 
 ``` CSS
 .banner {
@@ -77,7 +77,7 @@ The first element that was be stilyng going to be the _container_box_ with class
 ```
 
 
-We going to set the elements with the _btn_ class name with the letter color to white, give them a background color (#4E6166) to the element, align the content to the center, set the border property to none, give them a border radius of 5 pixeles, [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display) the element like a block, give a letter spacing of 0.1 em, a margin of 10 pixeles on top and bottom, a padding of 13 pixeles on top and bottom and a 20 pixeles on left and right and remove the text decoration of the element.
+We going to set the elements with the _btn_ class name with the letter color to white, give them a background color (#4E6166) to the element, align the content to the center, set the border property to none, and give them a border-radius of 5 pixels, [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display) the element like a block, give a letter spacing of 0.1 em, a margin of 10 pixels on top and bottom, padding of 13 pixels on top and bottom and 20 pixels on left and right and remove the text-decoration of the element.
 ``` CSS
 .btn {
 	color: white;
@@ -93,7 +93,7 @@ We going to set the elements with the _btn_ class name with the letter color to 
 }
 ```
 ### Message CSS
-1. The first div inside the container div going to styles with a with property of 45% related the container, float to the left related to his container and the other elements and give a padding of 20 pixeles.
+1. The first div inside the container div going to styles with a property of 45% related to the container, float to the left related to his container and the other elements and give padding of 20 pixels.
 ``` CSS
 .banner .welcome_msg {
 	width: 45%;
@@ -101,7 +101,7 @@ We going to set the elements with the _btn_ class name with the letter color to 
 	padding: 20px;
 }
 ```
-2. The header (\<h1>) tag inside the first div going to styles with a color different to was set in the conteiner, a margin of 25 pixeles on top and bottom, a font size of 2.4em to given a size to the letters and define a font familiy with the value 'Averia Serif Libre'
+2. The header (\<h1>) tag inside the first div going to styles with a color different to was set in the container, a margin of 25 pixels on top and bottom, a font size of 2.4em to give a size to the letters and define a font family with the value 'Averia Serif Libre'
 
 ``` CSS
 .banner .welcome_msg h1 {
@@ -111,7 +111,7 @@ We going to set the elements with the _btn_ class name with the letter color to 
 	font-family: 'Averia Serif Libre', cursive;
 }
 ```
-3. The paragraph (\<p>) tag inside the first div going to styles with a white color, a size of the letter ([font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size)) property to set the height of a line box. It's commonly used to set the distance between lines of text. of 1.5em and a ([line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)) and font familiy with the value 'Noto Serif'.
+3. The paragraph (\<p>) tag inside the first div going to styles with a white color, a size of the letter ([font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size)) property to set the height of a line box. It's commonly used to set the distance between lines of text. of 1.5em and a ([line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)) and font family with the value 'Noto Serif'.
 ``` CSS
 .banner .welcome_msg p {
 	color: white; 
@@ -138,7 +138,7 @@ We going to set the elements with the _btn_ class name with the letter color to 
 }
 ```
 
-6. An important characteristic of the CSS lenguage is the [pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes). A pseudo-class is a keyword added to a selector that specifies a special state of the selected element(s). One of this pseudo-class is [hover](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) that activate when the users interact with an element but not necessarily activate it. In our case when the user interact with the anchor element inside the _welcome_msg_ div change the color of the background.
+6. An important characteristic of the CSS language is the [pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes). A pseudo-class is a keyword added to a selector that specifies a special state of the selected element(s). One of this pseudo-class is [hover](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) which activates when the users interact with an element but do not necessarily activate it. In our case when the user interacts with the anchor element inside the _welcome_msg_ div change the color of the background.
 ``` CSS
 .banner .welcome_msg a:hover {
 	background: #374447;
@@ -148,7 +148,7 @@ We going to set the elements with the _btn_ class name with the letter color to 
 ![Partial Result](https://live.staticflickr.com/65535/52104052181_7cc4d21eda.jpg)
 
 ### Login Form CSS
-1. Now we going to work in the second div _login_dev_, give them a 50% of with related to his parent and float to the left of this container.
+1. Now we going to work in the second div _login_dev_, give them a 50% of with related to his parent, and float to the left of this container.
 ``` CSS
 .banner .login_div {
 	width: 50%;
@@ -171,7 +171,7 @@ We going to set the elements with the _btn_ class name with the letter color to 
 }
 ```
 
-4. As we mentioned before, the [input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) element is used to get information for the user, in this example we are going to set a width of 60%, a color letter equal to white, a border with the next properties: a 1 pixel of border size, a solid styled and border with a white color, a margin on top and bottom equal to 10 pixeles and on left and right on auto, a letter spacing on 1,3 pixeles and afont family with the value of 'Noto-Serif'.
+4. As we mentioned before, the [input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) element is used to get information for the user, in this example we are going to set a width of 60%, a color letter equal to white, a border with the next properties: a 1 pixel of border size, a solid styled and border with white color, a margin on top and bottom equal to 10 pixels and on left and right on auto, a letter-spacing on 1,3 pixels and a font family with the value of 'Noto-Serif'.
 ``` CSS
 .banner .login_div form input {
 	width: 60%;
