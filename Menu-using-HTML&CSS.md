@@ -1,16 +1,16 @@
 # Menu using HTML&CSS
 HTML
 ---
-We're going to explain the basic structure of the menu build by Awa in [Code with AKA](https://codewithawa.com/posts/how-to-create-a-blog-in-php-and-mysql-database) using the same code he used in his post:
+We're going to explain the basic structure of the menu built by Awa in [Code with AKA](https://codewithawa.com/posts/how-to-create-a-blog-in-php-and-mysql-database) using the same code he used in his post:
 
-1. Create a div that contain the menu, that was work like a _container box_
+1. Create a div that contains the menu, that was work like a _container box_
 
 ``` HTML
 <div class="navbar">
 </div>
 ```
 
-2. Inside de div (_container box_) we had created in the last step we add two more _boxes_, the first one contains the logo information related with the logo of our page. The second one is created to contain the menu of the page in our case contains 4 options with the respective reference to another pages
+2. Inside de div (_container box_) we had created in the last step we add two more _boxes_, the first one contains the logo information related with the logo of our page. The second one is created to contain the menu of the page in our case contains 4 options with the respective reference to another page
 
 ``` HTML
 <div class="navbar">
@@ -25,7 +25,7 @@ We're going to explain the basic structure of the menu build by Awa in [Code wit
 </div>
 ```
 
-3. Related to the HTML code the last step is add the information inside the #logo_div# _box_ in this case we're going to add a reference to the same page and a header with the name of the page
+3. Related to the HTML code the last step is to add the information inside the #logo_div# _box_ in this case we're going to add a reference to the same page and a header with the name of the page
 
 ``` HTML
 <div class="navbar">
@@ -79,13 +79,13 @@ CSS
 }
 ```
 
-   * The [list-style-type](https://developer.mozilla.org/en-US/docs/Web/CSS/list-style-type) is use for set the bullet point in an unordered list, in our case is set with not value (none).
+   * The [list-style-type](https://developer.mozilla.org/en-US/docs/Web/CSS/list-style-type) is used for setting the bullet point in an unordered list, in our case is set with no value (none).
 
-   * The [float](https://developer.mozilla.org/en-US/docs/Web/CSS/float) property places an element on the left or right side of its container, in our case we set the unordered list to the right of the _navbar_ container. Also we set the li tag with the float property to left to put in line each one in the unordered list.
+   * The [float](https://developer.mozilla.org/en-US/docs/Web/CSS/float) property places an element on the left or right side of its container, in our case we set the unordered list to the right of the _navbar_ container. Also, we set the li tag with the float property to the left to put in line each one in the unordered list.
 
-   * The [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)propety set the family letter of the text inside of the li tag html.
+   * The [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)property set the family letter of the text inside of the li tag html.
 
-3.  The html tag [anchor element (\<a\>\</a\>)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a) with [its href attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attr-href), creates a hyperlink to web pages, files, email addresses, locations in the same page, or anything else a URL can address.
+3.  The HTML tag [anchor element (\<a\>\</a\>)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a) with [its href attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attr-href), creates a hyperlink to web pages, files, email addresses, locations in the same page, or anything else a URL can address.
 
 ``` CSS
 .navbar ul li a {
@@ -101,9 +101,9 @@ CSS
 }
 ```
 
-   * The [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display) property allowed determine the behavior of this element according to the other siblings elements
+   * The [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display) property allowed determining the behavior of this element according to the other sibling's elements
 
-   * The [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) property determinate the color of the letters in the element.
+   * The [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) property determines the color of the letters in the element.
 
    * The [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) property sets the horizontal alignment of the content inside a block element.
 
